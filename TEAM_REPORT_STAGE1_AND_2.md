@@ -44,7 +44,7 @@ Course: Programming Fundamentals (VU MIF)
 Date: 2026-12-20
 
 ## 1. Team Update
-Meighler left the team after Stage 1. From Stage 2 onward, the team has 3 members: Jaime, Gvuldis, and Mohamed.
+After Stage 1, Meighler left the team and Mohamed did not participate in Stage 2. Stage 2 was completed by 2 members: Jaime and Gvuldis.
 
 ## 2. What we made in Stage 2
 - `post_manager.h` and `post_manager.c`: a C99 module using only the standard library (`stdio.h`, `stdlib.h`, `string.h`).
@@ -55,30 +55,28 @@ Meighler left the team after Stage 1. From Stage 2 onward, the team has 3 member
 - Added `<!-- POSTS_START -->` and `<!-- POSTS_END -->` comments to `index.html` so the C module knows where posts go, while keeping the page layout simple.
 
 ## 3. Team Roles (Stage 2)
-1. **Jaime** (Facilitator, Architect, Builder)
-   - Reorganized tasks for 3 people, tracked the Stage 2 deadline, wrote this Stage 2 report section, designed `post_manager.h`, and wrote `escape_html`, `unescape_html`, and `replace_between`.
+1. **Jaime** (Facilitator, Architect, Builder, Critic, Exhibitor)
+   - Reorganized Stage 2 tasks, tracked the deadline, wrote this Stage 2 report, designed `post_manager.h`, wrote `escape_html`/`unescape_html`/`replace_between`, verified builds and tests, added `Makefile` and `README.md`, and handled packaging and Moodle submission.
 2. **Gvuldis** (Builder, Critic, Designer)
-   - Wrote the blog post functions (`format_post`, `load_posts`, `save_posts`, `add_post`, `edit_post`, `delete_post`), wrote `test.c` to test edge cases, and updated `index.html` / `style.css` with the markers.
-3. **Mohamed** (Exhibitor, Critic, Designer)
-   - Wrote the `Makefile`, updated `README.md`, tested compiling and running the module, checked the HTML output, and packaged the Stage 2 submission archive for Moodle.
+   - Wrote the blog post functions (`format_post`, `load_posts`, `save_posts`, `add_post`, `edit_post`, `delete_post`) in `post_manager.c`, wrote `test.c` to test edge cases and compiler warnings, and updated `index.html` / `style.css` with the markers.
 
 ## 4. Time Spent by Activity Category (Stage 2)
-- Facilitator (planning / organizing): 2h (Jaime 2h)
-- Architect (analysis / design): 2h (Jaime 2h)
-- Builder (coding): 5h (Gvuldis 3h, Jaime 2h)
-- Critic (testing / reviews): 4h (Gvuldis 2h, Mohamed 2h)
-- Designer (HTML / CSS / output formatting): 2h (Gvuldis 1h, Mohamed 1h)
-- Exhibitor (Makefile / README / packaging / submission): 3h (Mohamed 3h)
-Total Stage 2 hours: 18h
+- Facilitator (planning / organizing): 1h (Jaime 1h)
+- Architect (analysis / design): 1h (Jaime 1h)
+- Builder (coding): 4h (Gvuldis 3h, Jaime 1h)
+- Critic (testing / reviews): 3h (Gvuldis 2h, Jaime 1h)
+- Designer (HTML / CSS / output formatting): 1h (Gvuldis 1h)
+- Exhibitor (Makefile / README / packaging / submission): 2h (Jaime 2h)
+Total Stage 2 hours: 12h
 
 Cumulative hours (Stage 1 + Stage 2):
-- Facilitator: 5h
-- Architect: 6h
-- Builder: 9h
-- Critic: 7h
-- Designer: 5h
-- Exhibitor: 6h
-Total so far: 38h
+- Facilitator: 4h
+- Architect: 5h
+- Builder: 8h
+- Critic: 6h
+- Designer: 4h
+- Exhibitor: 5h
+Total so far: 32h
 
 ## 5. Plan for Stage 3
 - Write `main.c` with a simple terminal menu (list posts, add post, edit post, delete post, exit) that calls `post_manager.c` directly.
